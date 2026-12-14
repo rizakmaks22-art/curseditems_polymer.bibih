@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "cursedfruits:font/boom.png",
+      "ascent": 28,
+      "height": 56,
+      "chars": ["\uE000"]
+    }
+  ]
+}
